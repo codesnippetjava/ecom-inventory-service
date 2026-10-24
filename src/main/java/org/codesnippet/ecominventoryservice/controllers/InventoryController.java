@@ -36,4 +36,6 @@ public class InventoryController {
     public String deleteProduct(@PathVariable Long productId){
         return inventoryService.deleteProduct(productId);
     }
+
+
 }
